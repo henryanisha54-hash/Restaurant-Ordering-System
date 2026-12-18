@@ -5,7 +5,7 @@
 #include <string>
 using namespace std;
 
-// Food class
+
 class Food {
 public:
     int id;
@@ -19,7 +19,7 @@ public:
     }
 };
 
-// Menu class
+
 class Menu {
 public:
     vector<Food> foods;
@@ -61,7 +61,7 @@ public:
     }
 };
 
-// Customer class
+
 class Customer {
 public:
     string name;
@@ -81,7 +81,7 @@ public:
     }
 };
 
-// Order class
+
 class Order {
 public:
     vector<Food> orderedFoods;
@@ -150,7 +150,6 @@ public:
     }
 };
 
-// Bill class
 class Bill {
 public:
     void generateBill(Customer &customer, Order &order) {
@@ -176,7 +175,7 @@ public:
     }
 };
 
-// Main function
+
 int main() {
     Menu menu;
     Customer customer;
